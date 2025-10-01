@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8-Week Web Scraping Schedule</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    <div class="container">
+        <h1>8-Week Web Scraping Learning Schedule</h1>
+        <p class="commitment">Time Commitment: 1 hour per day, Monday-Friday (40 hours total)</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Week</th>
+                    <th>Day</th>
+                    <th>Topic</th>
+                    <th>Task/Focus</th>
+                    <th>Done?</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="5" class="week-header week-1">WEEK 1: Foundations & Setup</td>
+                    <td>Mon (Day 1)</td>
+                    <td>Environment Setup</td>
+                    <td>Install Python/VS Code, setup venv, "hello world"</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Tue (Day 2)</td>
+                    <td>Python Basics Review</td>
+                    <td>Review variables, data types, loops, conditionals, write simple scripts</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Wed (Day 3)</td>
+                    <td>HTML/CSS Crash Course</td>
+                    <td>Learn HTML structure (tags, attributes) and CSS selectors (classes, IDs)</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Thu (Day 4)</td>
+                    <td>Browser DevTools</td>
+                    <td>Use F12, Inspect Element, Network tab; inspect Shopee.ph</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Fri (Day 5)</td>
+                    <td>Web Scraping Ethics & Legality</td>
+                    <td>Read robots.txt, Terms of Service, DPA 2012, rate limiting</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td rowspan="5" class="week-header week-2">WEEK 2: First Scraping Tools</td>
+                    <td>Mon (Day 6)</td>
+                    <td>HTTP Requests Basics</td>
+                    <td>Install 'requests', GET/POST, fetch quotes.toscrape.com, check status codes</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Tue (Day 7)</td>
+                    <td>BeautifulSoup Introduction</td>
+                    <td>Install 'beautifulsoup4', parsing, .find(), .find_all(), .text, .get()</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Wed (Day 8)</td>
+                    <td>CSS Selectors Deep Dive</td>
+                    <td>Learn .select() method, practice complex selectors</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Thu (Day 9)</td>
+                    <td>First Complete Scraper</td>
+                    <td>Combine requests + BeautifulSoup to scrape books.toscrape.com</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Fri (Day 10)</td>
+                    <td>Saving Data (CSV & JSON)</td>
+                    <td>Install 'pandas', convert to DataFrame, save as CSV and JSON</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td rowspan="5" class="week-header week-3">WEEK 3: Intermediate Techniques</td>
+                    <td>Mon (Day 11)</td>
+                    <td>Handling Multiple Pages</td>
+                    <td>Understand pagination, build URL patterns, add time.sleep() delays</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Tue (Day 12)</td>
+                    <td>Error Handling</td>
+                    <td>Learn try/except blocks, handle connection errors, use request timeout</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Wed (Day 13)</td>
+                    <td>Data Cleaning Basics</td>
+                    <td>Remove whitespace (.strip()), handle missing data, convert prices to numbers</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Thu (Day 14)</td>
+                    <td>User Agents & Headers</td>
+                    <td>Understand User-Agent, add headers, rotate user agents</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Fri (Day 15)</td>
+                    <td>Mini Project #1</td>
+                    <td>Scrape 50+ products across multiple pages, clean and save to CSV</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td rowspan="5" class="week-header week-4">WEEK 4: Dynamic Content & Advanced Tools</td>
+                    <td>Mon (Day 16)</td>
+                    <td>Understanding Dynamic Websites</td>
+                    <td>Static vs dynamic sites, JavaScript rendering, check Network tab for API calls</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Tue (Day 17)</td>
+                    <td>Selenium Setup</td>
+                    <td>Install 'selenium', download ChromeDriver, learn basic commands (driver.get)</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Wed (Day 18)</td>
+                    <td>Selenium Basics</td>
+                    <td>Find elements by CSS selector, use WebDriverWait for elements, driver.quit()</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Thu (Day 19)</td>
+                    <td>Handling Interactions</td>
+                    <td>Click buttons (.click()), fill forms (.send_keys()), scroll pages</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Fri (Day 20)</td>
+                    <td>Selenium vs Requests Comparison</td>
+                    <td>When to use each, speed comparison, headless browser mode</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td rowspan="5" class="week-header week-5">WEEK 5: Market Research Project (Filipino Focus)</td>
+                    <td>Mon (Day 21)</td>
+                    <td>Project Planning</td>
+                    <td>Choose niche, define research questions, identify target sites, check robots.txt</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Tue (Day 22)</td>
+                    <td>Site Analysis</td>
+                    <td>Inspect sites with DevTools, map HTML structure, identify CSS selectors</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Wed (Day 23)</td>
+                    <td>Build Scraper #1</td>
+                    <td>Write scraper for first platform (include error handling, delays, headers)</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Thu (Day 24)</td>
+                    <td>Build Scraper #2</td>
+                    <td>Write scraper for second platform, handle unique challenges, combine datasets</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Fri (Day 25)</td>
+                    <td>Data Cleaning & Quality Check</td>
+                    <td>Remove duplicates, handle missing values, standardize formats (prices, dates)</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                 <tr>
+                    <td rowspan="5" class="week-header week-6">WEEK 6: Data Analysis & Visualization</td>
+                    <td>Mon (Day 26)</td>
+                    <td>Exploratory Data Analysis</td>
+                    <td>Load data with pandas, use .describe(), .info(), find min/max/avg prices</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Tue (Day 27)</td>
+                    <td>Data Visualization Setup</td>
+                    <td>Install 'matplotlib' and 'seaborn', create basic charts (bar, histogram)</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Wed (Day 28)</td>
+                    <td>Advanced Visualizations</td>
+                    <td>Create scatter plots, box plots, compare competitor pricing, add labels</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Thu (Day 29)</td>
+                    <td>Insights & Reporting</td>
+                    <td>Answer research questions, write key findings, create actionable insights</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Fri (Day 30)</td>
+                    <td>Jupyter Notebook Package</td>
+                    <td>Convert scripts to Notebook, add markdown cells and visualizations inline</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td rowspan="5" class="week-header week-7">WEEK 7: Scrapy Framework & Scalability</td>
+                    <td>Mon (Day 31)</td>
+                    <td>Scrapy Introduction</td>
+                    <td>Install 'scrapy', learn architecture (spiders, items, pipelines), create first project</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Tue (Day 32)</td>
+                    <td>First Scrapy Spider</td>
+                    <td>Create spider, define start_urls and parse() method, run scrapy crawl</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Wed (Day 33)</td>
+                    <td>Scrapy Items & Pipelines</td>
+                    <td>Define Item class, create pipeline for data processing, save to CSV/JSON</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Thu (Day 34)</td>
+                    <td>Following Links with Scrapy</td>
+                    <td>Use response.follow() for pagination, scrape multiple pages/detail pages</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Fri (Day 35)</td>
+                    <td>Scrapy Best Practices</td>
+                    <td>Set download delays, concurrent requests limits, Auto Throttle, robots.txt obedience</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                 <tr>
+                    <td rowspan="5" class="week-header week-8">WEEK 8: Professional Package & Deployment</td>
+                    <td>Mon (Day 36)</td>
+                    <td>Create Scraping Checklist</td>
+                    <td>Document permission checks, define rate limits, add legal disclaimers</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Tue (Day 37)</td>
+                    <td>Web Scraping Policy Document</td>
+                    <td>Draft ethical scraping policy, include data handling and DPA 2012 compliance</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Wed (Day 38)</td>
+                    <td>Scheduling & Automation</td>
+                    <td>Learn cron jobs/Task Scheduler, schedule scraper, set up error notifications</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Thu (Day 39)</td>
+                    <td>Portfolio Project</td>
+                    <td>Polish best project, write clear README, add requirements.txt, sample output</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+                <tr>
+                    <td>Fri (Day 40)</td>
+                    <td>Service Offering & Marketing</td>
+                    <td>Define web scraping services, create pricing, plan positioning as ethical intelligence</td>
+                    <td><input type="checkbox" onclick="toggleTask(this)"></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        function toggleTask(checkbox) {
+            const row = checkbox.closest('tr'); // Get the closest table row
+            if (checkbox.checked) {
+                row.classList.add('completed'); // Add a class for styling
+            } else {
+                row.classList.remove('completed'); // Remove the class
+            }
+        }
+    </script>
+</body>
+</html>
