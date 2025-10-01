@@ -1,0 +1,106 @@
+/* Basic Reset and Body Style */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f7f6; /* Light background for the page */
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #007bff; /* Blue color for the main header */
+    text-align: center;
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 15px;
+    margin-top: 0;
+}
+
+.commitment {
+    text-align: center;
+    font-style: italic;
+    color: #6c757d;
+    margin-bottom: 30px;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse; /* Makes borders single line */
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+thead th {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 10px;
+    text-align: left;
+    border: 1px solid #0056b3;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f8f9fa; /* Zebra striping for readability */
+}
+
+tbody td {
+    border: 1px solid #dee2e6;
+    padding: 10px;
+    vertical-align: top;
+}
+
+/* Week Header Styling */
+.week-header {
+    font-weight: bold;
+    color: #fff;
+    text-align: center;
+    vertical-align: middle !important;
+    font-size: 1.1em;
+}
+
+/* Unique colors for each week header (Graphic Design focus!) */
+.week-1 { background-color: #28a745; } /* Green */
+.week-2 { background-color: #ffc107; color: #333; } /* Yellow */
+.week-3 { background-color: #dc3545; } /* Red */
+.week-4 { background-color: #17a2b8; } /* Cyan */
+.week-5 { background-color: #6f42c1; } /* Purple */
+.week-6 { background-color: #fd7e14; } /* Orange */
+.week-7 { background-color: #20c997; } /* Teal */
+.week-8 { background-color: #6c757d; } /* Gray */
+
+/* 'Done' Checkbox Column */
+tbody td:last-child {
+    text-align: center;
+    width: 50px; /* Make the checkbox column narrow */
+}
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    margin: 0;
+}
+
+/* Interactive 'Completed' Style (The magic!) */
+.completed {
+    background-color: #e9f7ef !important; /* Lighter shade of green for completed rows */
+    color: #6c757d; /* Fade text slightly */
+    text-decoration: line-through; /* Strike through the completed task */
+    opacity: 0.8;
+    transition: all 0.3s ease; /* Smooth transition */
+}
+
+/* Ensure the checkbox itself is still visible and clickable */
+.completed input[type="checkbox"] {
+    opacity: 1;
+    text-decoration: none; /* Remove strike-through on the checkbox */
+}
